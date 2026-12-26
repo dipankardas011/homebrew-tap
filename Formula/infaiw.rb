@@ -1,28 +1,28 @@
 class Infaiw < Formula
   desc "Agent and workflow engine for infai"
   homepage "https://github.com/dipankardas011/infai"
-  version "0.37.5"
+  version "0.38.0"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
       url "https://github.com/dipankardas011/infai/releases/download/infaiw-v#{version}/infaiw_#{version}_darwin_amd64.tar.gz"
-      sha256 "12b4b6f9ddff1686862ef9923127fbc4bf39dc0fd22b7314c7c6dda9dbc669fa"
+      sha256 "00652c43e82bab9d38a9e0372b1bae26921ef5076787ebe69ee82e684239db8c"
     end
     on_arm do
       url "https://github.com/dipankardas011/infai/releases/download/infaiw-v#{version}/infaiw_#{version}_darwin_arm64.tar.gz"
-      sha256 "21ffcaacf16db41ea3c1271dfcea84e548e447df2d4a19d747308ff60c2825eb"
+      sha256 "3e3ff380dc0336107ad6d85e5b4ebefb76091b6cbb1fa0ce2da283035e564541"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/dipankardas011/infai/releases/download/infaiw-v#{version}/infaiw_#{version}_linux_amd64.tar.gz"
-      sha256 "11b0e3485da29ee28d8044dd269a299d2d08b8d476b27654c1217b7734817f26"
+      sha256 "c1b03d5b2ed93362801662091ad84d28775ac10fc85ffacfc97df9806496f822"
     end
     on_arm do
       url "https://github.com/dipankardas011/infai/releases/download/infaiw-v#{version}/infaiw_#{version}_linux_arm64.tar.gz"
-      sha256 "32682b37b9770c02e5201c95decf7a5b2a34b0313595bc8b8ecd460e3bffafd0"
+      sha256 "9f9783227cb92a9ab73e38dad2658e1bf5b131fd4757ee7f81434b20ae1468b7"
     end
   end
 
